@@ -3,7 +3,7 @@ public class Main {
 
     public static void main(String[] args) {
         // Define the numbers and the operation
-        double number1 = 10.5;
+        double number1 = 11.5;
         double number2 = 5.2;
         char operation = '+'; // Can be '+', '-', '*', or '/'
 
